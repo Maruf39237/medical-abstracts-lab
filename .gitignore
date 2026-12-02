@@ -1,4 +1,3 @@
-@'
 # Model weights and checkpoints
 *.safetensors
 *.bin
@@ -67,8 +66,4 @@ desktop.ini
 /Unclassified/
 /Conflicts/
 /Recovery_Checkpoints/
-'@ | Set-Content .gitignore -Encoding ascii
 
-Get-Content .gitignore
-# Temporarily excluded
-/README.md
