@@ -1,0 +1,12 @@
+{
+  "fingerprint": "81e91881de14ef1a6a53beca089cbd7a07ce6d3fd07fe679943174a3e10ff435",
+  "method": {
+    "name": "Maximum Token Length (512)",
+    "loss": "weighted",
+    "max_length": 512,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "microsoft/MiniLM-L12-H384-uncased"
+}

@@ -1,0 +1,12 @@
+{
+  "fingerprint": "f986e65ca000a6f74aa26a769979bc55055ccf000d6ad77ef9f1d3468b6f4856",
+  "method": {
+    "name": "Square Root Class Weight",
+    "loss": "sqrt",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "microsoft/MiniLM-L12-H384-uncased"
+}

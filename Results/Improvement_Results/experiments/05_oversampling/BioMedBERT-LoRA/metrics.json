@@ -1,0 +1,79 @@
+{
+  "status": "success",
+  "fingerprint": "94788a20944298c2f611204271429beca449c0c943675f569777b4a92f3ea0b2",
+  "method_id": "05_oversampling",
+  "method": "Random Oversampling",
+  "model_name": "BioMedBERT-LoRA",
+  "model_id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+  "max_length": 256,
+  "loss": "unweighted",
+  "num_train": 16335,
+  "num_validation": 1733,
+  "num_test": 2888,
+  "epochs_configured": 6,
+  "epochs_completed": 4.0,
+  "validation_accuracy": 0.6324293133294865,
+  "validation_macro_f1": 0.6313182149070509,
+  "total_parameters": 111259402,
+  "trainable_parameters": 1773317,
+  "trainable_percent": 1.5938581082792447,
+  "batch_size": 8,
+  "gradient_accumulation": 2,
+  "effective_batch_size": 32,
+  "training_minutes_this_session": 28.831360197950016,
+  "elapsed_minutes_this_session": 29.887868962366703,
+  "peak_gpu_memory_mb": 1695.787109375,
+  "model_files_mb": 7.67625617980957,
+  "accuracy": 0.6405817174515236,
+  "balanced_accuracy": 0.7165600398665765,
+  "macro_precision": 0.6428359807795114,
+  "weighted_precision": 0.6810003443795587,
+  "macro_recall": 0.7165600398665765,
+  "weighted_recall": 0.6405817174515236,
+  "macro_f1": 0.6387744196707221,
+  "weighted_f1": 0.6095532545059077,
+  "micro_f1": 0.6405817174515236,
+  "macro_roc_auc_ovr": 0.8916649789519531,
+  "macro_average_precision_ovr": 0.6773595928379434,
+  "log_loss": 0.884670048513375,
+  "matthews_corrcoef": 0.5765181076909494,
+  "cohen_kappa": 0.5547912003307718,
+  "macro_specificity": 0.9121931361530441,
+  "confusion_matrix": [
+    [
+      507,
+      41,
+      57,
+      10,
+      18
+    ],
+    [
+      25,
+      247,
+      8,
+      3,
+      16
+    ],
+    [
+      13,
+      9,
+      326,
+      19,
+      18
+    ],
+    [
+      12,
+      14,
+      44,
+      514,
+      26
+    ],
+    [
+      143,
+      163,
+      189,
+      210,
+      256
+    ]
+  ]
+}

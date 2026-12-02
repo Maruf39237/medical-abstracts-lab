@@ -1,0 +1,12 @@
+{
+  "fingerprint": "d37931e4ce48450acf26eaeaa98dc4ed277227f6c158851f9b5b3dc81110c7ed",
+  "method": {
+    "name": "Maximum Token Length (512)",
+    "loss": "weighted",
+    "max_length": 512,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "distilbert-base-uncased"
+}

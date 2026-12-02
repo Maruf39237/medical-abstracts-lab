@@ -1,0 +1,12 @@
+{
+  "fingerprint": "ee2c75f7c0f309655eea0c9be882d78b61c29bbb21edcfe84aa3aaa3301ada95",
+  "method": {
+    "name": "Unweighted Cross-Entropy",
+    "loss": "unweighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "distilbert-base-uncased"
+}

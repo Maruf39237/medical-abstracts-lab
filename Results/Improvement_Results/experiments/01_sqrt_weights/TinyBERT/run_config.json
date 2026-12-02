@@ -1,0 +1,12 @@
+{
+  "fingerprint": "67d1a035f373f81fd30ea2c180a8be546fefb5e3bc5a4fc68ed8759e6d189cf4",
+  "method": {
+    "name": "Square Root Class Weight",
+    "loss": "sqrt",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "huawei-noah/TinyBERT_General_4L_312D"
+}

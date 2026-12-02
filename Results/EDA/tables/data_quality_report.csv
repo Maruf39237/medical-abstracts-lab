@@ -1,0 +1,8 @@
+Check,Count
+Missing abstract values,0
+Empty abstracts after whitespace normalization,0
+Missing target labels,0
+Repeated abstract rows beyond first occurrence,3211
+Repeated abstract groups,2929
+Abstract groups appearing in both train and test,988
+Abstract groups with conflicting target labels,2929

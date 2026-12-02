@@ -1,0 +1,12 @@
+{
+  "fingerprint": "43d0fa80d502c5a78ac14b63369871cbc410dd8589fe3c24def164456bd96a66",
+  "method": {
+    "name": "Text Data Augmentation",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "augment"
+  },
+  "model_id": "distilbert-base-uncased"
+}

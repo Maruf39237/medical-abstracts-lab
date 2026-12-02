@@ -1,0 +1,12 @@
+{
+  "fingerprint": "b79b3fb9413d5b97633120469e951c925c6850701a78c26bb9ad0d5aa38355ac",
+  "method": {
+    "name": "Square Root Class Weight",
+    "loss": "sqrt",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext"
+}

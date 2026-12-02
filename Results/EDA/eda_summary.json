@@ -1,0 +1,38 @@
+{
+  "dataset_id": "TimSchopf/medical_abstracts",
+  "total_abstracts": 14438,
+  "train_abstracts": 11550,
+  "test_abstracts": 2888,
+  "number_of_classes": 5,
+  "label_mapping": {
+    "1": "neoplasms",
+    "2": "digestive system diseases",
+    "3": "nervous system diseases",
+    "4": "cardiovascular diseases",
+    "5": "general pathological conditions"
+  },
+  "class_counts": {
+    "neoplasms": 3163,
+    "digestive system diseases": 1494,
+    "nervous system diseases": 1925,
+    "cardiovascular diseases": 3051,
+    "general pathological conditions": 4805
+  },
+  "class_percentages": {
+    "neoplasms": 21.9075,
+    "digestive system diseases": 10.3477,
+    "nervous system diseases": 13.3329,
+    "cardiovascular diseases": 21.1317,
+    "general pathological conditions": 33.2802
+  },
+  "imbalance_ratio_largest_to_smallest": 3.2162,
+  "missing_abstract_rows": 0,
+  "empty_abstract_rows": 0,
+  "missing_target_rows": 0,
+  "repeated_abstract_rows_beyond_first": 3211,
+  "cross_split_repeated_abstract_groups": 988,
+  "conflicting_label_abstract_groups": 2929,
+  "png_dpi": 600,
+  "figure_directory": "/kaggle/working/Assets/Medical_Abstracts_EDA/figures",
+  "table_directory": "/kaggle/working/Assets/Medical_Abstracts_EDA/tables"
+}

@@ -1,0 +1,9 @@
+{
+  "models": {
+    "BERT-Tiny::baseline": {
+      "repo_id": "YOUR_USERNAME/YOUR_MODEL_REPO",
+      "revision": "REPLACE_WITH_40_CHARACTER_COMMIT_SHA",
+      "subfolder": "BERT-Tiny/baseline"
+    }
+  }
+}

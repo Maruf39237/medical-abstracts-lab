@@ -1,0 +1,79 @@
+{
+  "status": "success",
+  "fingerprint": "02f5a2ef9268ed93eb0124efe2e9f8ccda2f280fddf4b7c9a0e165c62e854fa4",
+  "method_id": "03_max_length",
+  "method": "Maximum Token Length (512)",
+  "model_name": "TinyBERT",
+  "model_id": "huawei-noah/TinyBERT_General_4L_312D",
+  "max_length": 512,
+  "loss": "weighted",
+  "num_train": 9817,
+  "num_validation": 1733,
+  "num_test": 2888,
+  "epochs_configured": 3,
+  "epochs_completed": 3.0,
+  "validation_accuracy": 0.4720138488170802,
+  "validation_macro_f1": 0.41532847289606795,
+  "total_parameters": 14351813,
+  "trainable_parameters": 14351813,
+  "trainable_percent": 100.0,
+  "batch_size": 4,
+  "gradient_accumulation": 4,
+  "effective_batch_size": 32,
+  "training_minutes_this_session": 3.9092172696833436,
+  "elapsed_minutes_this_session": 4.339042937483343,
+  "peak_gpu_memory_mb": 440.76171875,
+  "model_files_mb": 55.66316795349121,
+  "accuracy": 0.46883656509695293,
+  "balanced_accuracy": 0.5070411176995496,
+  "macro_precision": 0.4713130869173132,
+  "weighted_precision": 0.5184511896494688,
+  "macro_recall": 0.5070411176995496,
+  "weighted_recall": 0.46883656509695293,
+  "macro_f1": 0.40455654274995334,
+  "weighted_f1": 0.3790120749012005,
+  "micro_f1": 0.46883656509695293,
+  "macro_roc_auc_ovr": 0.7810936090889161,
+  "macro_average_precision_ovr": 0.4690443466117572,
+  "log_loss": 1.2841635651085648,
+  "matthews_corrcoef": 0.38737214574320433,
+  "cohen_kappa": 0.3495172687604745,
+  "macro_specificity": 0.8711922460221893,
+  "confusion_matrix": [
+    [
+      537,
+      18,
+      57,
+      18,
+      3
+    ],
+    [
+      68,
+      54,
+      123,
+      51,
+      3
+    ],
+    [
+      37,
+      10,
+      276,
+      60,
+      2
+    ],
+    [
+      22,
+      15,
+      99,
+      472,
+      2
+    ],
+    [
+      194,
+      75,
+      364,
+      313,
+      15
+    ]
+  ]
+}

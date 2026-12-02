@@ -1,0 +1,12 @@
+{
+  "fingerprint": "c73257ff5444db366a9190f960c04afdf51c61f7f2ce5e12a12e2b9cac98ba67",
+  "method": {
+    "name": "Square Root Class Weight",
+    "loss": "sqrt",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "distilbert-base-uncased"
+}

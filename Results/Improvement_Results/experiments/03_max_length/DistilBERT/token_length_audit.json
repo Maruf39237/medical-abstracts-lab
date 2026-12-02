@@ -1,0 +1,8 @@
+{
+  "training_samples": 9817,
+  "median_tokens": 269.0,
+  "over_256": 5295,
+  "over_512": 377,
+  "over_256_percent": 53.93704797799735,
+  "over_512_percent": 3.8402770703881024
+}

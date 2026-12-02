@@ -1,0 +1,12 @@
+{
+  "fingerprint": "586dacd02d4e3027c8b31d09610842402a2a58ab3f4c1706c789965ce5d9120b",
+  "method": {
+    "name": "Increased Epochs",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 5,
+    "lora_epochs": 8,
+    "sampling": "original"
+  },
+  "model_id": "distilbert-base-uncased"
+}

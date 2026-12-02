@@ -1,0 +1,12 @@
+{
+  "fingerprint": "4a1d48a1f4592b40a5353cc00e5cf9b41a45c099e71f41e4d7fe2c427415ba59",
+  "method": {
+    "name": "Unweighted Cross-Entropy",
+    "loss": "unweighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "huawei-noah/TinyBERT_General_4L_312D"
+}

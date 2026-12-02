@@ -1,0 +1,42 @@
+{
+  "BERT-Tiny::baseline": {
+    "model_id": "prajjwal1/bert-tiny",
+    "config_sha256": "fc885ce3278f200b41e65ec6e9868fa4dbbef9f0a1dda119e5f3bca4f4e3449a",
+    "total_parameters": 4386565,
+    "trainable_parameters": 4386565,
+    "trainable_percent": 100.0,
+    "source": "Local saved baseline config, meta-device model construction, matched against all six Notebook 04 same-model runs. Baseline Notebook 02 uses full fine-tuning; not a historical measurement."
+  },
+  "TinyBERT::baseline": {
+    "model_id": "huawei-noah/TinyBERT_General_4L_312D",
+    "config_sha256": "a045bc15d7771aab8677861f50649466b163e96f4b859e2e22c9af8a872405e4",
+    "total_parameters": 14351813,
+    "trainable_parameters": 14351813,
+    "trainable_percent": 100.0,
+    "source": "Local saved baseline config, meta-device model construction, matched against all six Notebook 04 same-model runs. Baseline Notebook 02 uses full fine-tuning; not a historical measurement."
+  },
+  "DistilBERT::baseline": {
+    "model_id": "distilbert-base-uncased",
+    "config_sha256": "2b253fd74f0ca16ee42feb3da7d8172e3f587df3616b5462f9100d093b9d1a1e",
+    "total_parameters": 66957317,
+    "trainable_parameters": 66957317,
+    "trainable_percent": 100.0,
+    "source": "Local saved baseline config, meta-device model construction, matched against all six Notebook 04 same-model runs. Baseline Notebook 02 uses full fine-tuning; not a historical measurement."
+  },
+  "MiniLM::baseline": {
+    "model_id": "microsoft/MiniLM-L12-H384-uncased",
+    "config_sha256": "1724e209d34d2e7ae37a251e0a8eaf4b80dcf9ae3dc2a34776631820e668aa27",
+    "total_parameters": 33361925,
+    "trainable_parameters": 33361925,
+    "trainable_percent": 100.0,
+    "source": "Local saved baseline config, meta-device model construction, matched against all six Notebook 04 same-model runs. Baseline Notebook 02 uses full fine-tuning; not a historical measurement."
+  },
+  "MobileBERT::baseline": {
+    "model_id": "google/mobilebert-uncased",
+    "config_sha256": "d385d36f003bd78b4e7d0568648f25cea030457be19a21eb92c35d67a1346b66",
+    "total_parameters": 24584453,
+    "trainable_parameters": 24584453,
+    "trainable_percent": 100.0,
+    "source": "Local saved baseline config, meta-device model construction, matched against all six Notebook 04 same-model runs. Baseline Notebook 02 uses full fine-tuning; not a historical measurement."
+  }
+}

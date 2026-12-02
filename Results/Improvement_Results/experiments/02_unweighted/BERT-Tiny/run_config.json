@@ -1,0 +1,12 @@
+{
+  "fingerprint": "451704fc6ffbb8e67a3ff0dc18d67fd39425dad97f55fc27685ce74f49812a4c",
+  "method": {
+    "name": "Unweighted Cross-Entropy",
+    "loss": "unweighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "prajjwal1/bert-tiny"
+}

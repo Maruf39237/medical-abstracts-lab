@@ -1,0 +1,12 @@
+{
+  "fingerprint": "b182f0576a6b3c5c7837abc45e9c8e70377f07928c6a69c9c5ea32ae104f9964",
+  "method": {
+    "name": "Text Data Augmentation",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "augment"
+  },
+  "model_id": "microsoft/MiniLM-L12-H384-uncased"
+}

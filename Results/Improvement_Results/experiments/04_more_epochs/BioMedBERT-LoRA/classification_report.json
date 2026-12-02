@@ -1,0 +1,45 @@
+{
+  "neoplasms": {
+    "precision": 0.6954248366013072,
+    "recall": 0.8404423380726699,
+    "f1-score": 0.7610872675250357,
+    "support": 633.0
+  },
+  "digestive system diseases": {
+    "precision": 0.5273522975929978,
+    "recall": 0.8060200668896321,
+    "f1-score": 0.6375661375661376,
+    "support": 299.0
+  },
+  "nervous system diseases": {
+    "precision": 0.5380622837370242,
+    "recall": 0.8077922077922078,
+    "f1-score": 0.6458982346832814,
+    "support": 385.0
+  },
+  "cardiovascular diseases": {
+    "precision": 0.6885906040268457,
+    "recall": 0.840983606557377,
+    "f1-score": 0.7571955719557195,
+    "support": 610.0
+  },
+  "general pathological conditions": {
+    "precision": 0.7551020408163265,
+    "recall": 0.2695109261186264,
+    "f1-score": 0.39723926380368096,
+    "support": 961.0
+  },
+  "accuracy": 0.6426592797783933,
+  "macro avg": {
+    "precision": 0.6409064125549003,
+    "recall": 0.7129498290861027,
+    "f1-score": 0.6397972951067711,
+    "support": 2888.0
+  },
+  "weighted avg": {
+    "precision": 0.6754603765472832,
+    "recall": 0.6426592797783933,
+    "f1-score": 0.6110483266056137,
+    "support": 2888.0
+  }
+}

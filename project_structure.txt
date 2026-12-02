@@ -1,0 +1,67 @@
+﻿NLP-project-decease-detection-from-report/
+|-- .streamlit/
+|   `-- config.toml
+|-- app_pages/
+|   |-- __init__.py
+|   |-- about.py
+|   |-- classwise.py
+|   |-- eda.py
+|   |-- experiments.py
+|   |-- home.py
+|   |-- leaderboard.py
+|   |-- prediction.py
+|   |-- resources.py
+|   `-- results.py
+|-- config/
+|   |-- catalog.json
+|   |-- remote_models.example.json
+|   |-- remote_models.json
+|   |-- supplemental_baseline_recovery.json
+|   |-- supplemental_lora_training.json
+|   `-- supplemental_verified_parameters.json
+|-- kaggle/
+|   |-- 01-eda.ipynb
+|   |-- 02-pretrained-models-run.ipynb
+|   |-- 03-biomedbert-lora-medical-abstracts.ipynb
+|   |-- 04-medical-abstracts-performance-improvement.ipynb
+|   `-- 05-file04-export-only-audited.ipynb
+|-- Models/
+|   |-- Medical_Abstracts_Classification/
+|   |-- Medical_Abstracts_Improvement/
+|   `-- Medical_Abstracts_LoRA/
+|-- Results/
+|   |-- Baseline_Results/
+|   |-- EDA/
+|   |-- Improvement_Results/
+|   |-- LoRA_Results/
+|   `-- Reports/
+|-- scripts/
+|   |-- __init__.py
+|   |-- export_test_data.py
+|   |-- final_project_audit.py
+|   |-- measure_website_ram.py
+|   |-- prepare_app.py
+|   |-- recover_baseline_resources.py
+|   |-- upload_models_hf.py
+|   |-- verify_hf_upload.py
+|   `-- verify_models.py
+|-- static/
+|   |-- assets/
+|   `-- figures/
+|-- tests/
+|   |-- test_app_core.py
+|   |-- test_baseline_recovery.py
+|   `-- test_supplemental.py
+|-- utils/
+|   |-- __init__.py
+|   |-- common.py
+|   |-- inference.py
+|   |-- supplemental.py
+|   |-- supplemental_ui.py
+|   |-- ui.py
+|   `-- worker.py
+|-- .gitignore
+|-- app.py
+|-- project_structure.txt
+|-- README.md
+`-- requirements.txt

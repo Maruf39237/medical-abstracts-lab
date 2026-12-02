@@ -1,0 +1,74 @@
+@'
+# Model weights and checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python and notebook caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and credentials
+.env
+.env.*
+.envrc
+.streamlit/secrets.toml
+.huggingface/
+.cache/
+*.pem
+*.key
+credentials.json
+token.json
+
+# Local maintenance records
+/scripts/records/
+/scripts/legacy/
+/Results/Reports/inference_smoke_test_selected.csv
+/Results/Reports/website_ram_measurements.csv
+
+# Archives and temporary files
+*.zip
+*.rar
+*.7z
+*.tmp
+*.log
+*.bak
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Legacy project directories
+/ZIP_Input/
+/Deployment/
+/EDA/
+/Baseline_Results/
+/LoRA_Results/
+/Improvement_Results/
+/Notebooks/
+/Pages/
+/Reports/
+/Unclassified/
+/Conflicts/
+/Recovery_Checkpoints/
+'@ | Set-Content .gitignore -Encoding ascii
+
+Get-Content .gitignore
+# Temporarily excluded
+/README.md

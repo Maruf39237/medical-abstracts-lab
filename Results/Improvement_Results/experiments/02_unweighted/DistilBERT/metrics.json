@@ -1,0 +1,79 @@
+{
+  "status": "success",
+  "fingerprint": "ee2c75f7c0f309655eea0c9be882d78b61c29bbb21edcfe84aa3aaa3301ada95",
+  "method_id": "02_unweighted",
+  "method": "Unweighted Cross-Entropy",
+  "model_name": "DistilBERT",
+  "model_id": "distilbert-base-uncased",
+  "max_length": 256,
+  "loss": "unweighted",
+  "num_train": 9817,
+  "num_validation": 1733,
+  "num_test": 2888,
+  "epochs_configured": 3,
+  "epochs_completed": 3.0,
+  "validation_accuracy": 0.6324293133294865,
+  "validation_macro_f1": 0.6264780290293513,
+  "total_parameters": 66957317,
+  "trainable_parameters": 66957317,
+  "trainable_percent": 100.0,
+  "batch_size": 8,
+  "gradient_accumulation": 2,
+  "effective_batch_size": 32,
+  "training_minutes_this_session": 8.2766662659,
+  "elapsed_minutes_this_session": 8.785153911433333,
+  "peak_gpu_memory_mb": 1695.1337890625,
+  "model_files_mb": 256.34105110168457,
+  "accuracy": 0.646814404432133,
+  "balanced_accuracy": 0.6750172514840261,
+  "macro_precision": 0.6323500498861788,
+  "weighted_precision": 0.6429388753527592,
+  "macro_recall": 0.6750172514840261,
+  "weighted_recall": 0.646814404432133,
+  "macro_f1": 0.6464273348218486,
+  "weighted_f1": 0.6354238246929088,
+  "micro_f1": 0.646814404432133,
+  "macro_roc_auc_ovr": 0.8885343698512335,
+  "macro_average_precision_ovr": 0.6633204430667797,
+  "log_loss": 0.8548882318527996,
+  "matthews_corrcoef": 0.5552973944163248,
+  "cohen_kappa": 0.5498381669310398,
+  "macro_specificity": 0.9094038363439354,
+  "confusion_matrix": [
+    [
+      526,
+      19,
+      28,
+      9,
+      51
+    ],
+    [
+      36,
+      199,
+      5,
+      3,
+      56
+    ],
+    [
+      28,
+      10,
+      255,
+      22,
+      70
+    ],
+    [
+      16,
+      13,
+      25,
+      488,
+      68
+    ],
+    [
+      143,
+      117,
+      119,
+      182,
+      400
+    ]
+  ]
+}

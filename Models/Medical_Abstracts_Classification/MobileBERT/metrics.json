@@ -1,0 +1,153 @@
+{
+  "model_name": "MobileBERT",
+  "model_id": "google/mobilebert-uncased",
+  "status": "success",
+  "error": null,
+  "best_validation_macro_f1": 0.6156223934987188,
+  "accuracy": 0.6049168975069252,
+  "balanced_accuracy": 0.6646983483814902,
+  "macro_precision": 0.5922959004528191,
+  "weighted_precision": 0.6097831143472014,
+  "macro_recall": 0.6646983483814902,
+  "weighted_recall": 0.6049168975069252,
+  "macro_f1": 0.6063496697385005,
+  "weighted_f1": 0.581407776215328,
+  "micro_f1": 0.6049168975069252,
+  "macro_roc_auc_ovr": 0.8717992477214184,
+  "macro_average_precision_ovr": 0.6323523799329317,
+  "log_loss": 0.9537492046477022,
+  "matthews_corrcoef": 0.5184343722534993,
+  "cohen_kappa": 0.5055783595330253,
+  "macro_specificity": 0.9011477928183437,
+  "per_class_metrics": {
+    "neoplasms": {
+      "precision": 0.6847977684797768,
+      "recall": 0.7756714060031595,
+      "f1_score": 0.7274074074074074,
+      "specificity": 0.8997782705099778,
+      "support": 633
+    },
+    "digestive system diseases": {
+      "precision": 0.475103734439834,
+      "recall": 0.7658862876254181,
+      "f1_score": 0.586427656850192,
+      "specificity": 0.9022788721514098,
+      "support": 299
+    },
+    "nervous system diseases": {
+      "precision": 0.5506072874493927,
+      "recall": 0.7064935064935065,
+      "f1_score": 0.6188850967007964,
+      "specificity": 0.9113064322812625,
+      "support": 385
+    },
+    "cardiovascular diseases": {
+      "precision": 0.6514131897711979,
+      "recall": 0.7934426229508197,
+      "f1_score": 0.7154471544715447,
+      "specificity": 0.8863037752414399,
+      "support": 610
+    },
+    "general pathological conditions": {
+      "precision": 0.5995575221238938,
+      "recall": 0.28199791883454733,
+      "f1_score": 0.38358103326256193,
+      "specificity": 0.9060716139076285,
+      "support": 961
+    }
+  },
+  "classification_report": {
+    "neoplasms": {
+      "precision": 0.6847977684797768,
+      "recall": 0.7756714060031595,
+      "f1-score": 0.7274074074074074,
+      "support": 633.0
+    },
+    "digestive system diseases": {
+      "precision": 0.475103734439834,
+      "recall": 0.7658862876254181,
+      "f1-score": 0.586427656850192,
+      "support": 299.0
+    },
+    "nervous system diseases": {
+      "precision": 0.5506072874493927,
+      "recall": 0.7064935064935065,
+      "f1-score": 0.6188850967007964,
+      "support": 385.0
+    },
+    "cardiovascular diseases": {
+      "precision": 0.6514131897711979,
+      "recall": 0.7934426229508197,
+      "f1-score": 0.7154471544715447,
+      "support": 610.0
+    },
+    "general pathological conditions": {
+      "precision": 0.5995575221238938,
+      "recall": 0.28199791883454733,
+      "f1-score": 0.38358103326256193,
+      "support": 961.0
+    },
+    "accuracy": 0.6049168975069252,
+    "macro avg": {
+      "precision": 0.5922959004528191,
+      "recall": 0.6646983483814902,
+      "f1-score": 0.6063496697385005,
+      "support": 2888.0
+    },
+    "weighted avg": {
+      "precision": 0.6097831143472014,
+      "recall": 0.6049168975069252,
+      "f1-score": 0.581407776215328,
+      "support": 2888.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      491,
+      45,
+      36,
+      12,
+      49
+    ],
+    [
+      34,
+      229,
+      4,
+      6,
+      26
+    ],
+    [
+      23,
+      11,
+      272,
+      28,
+      51
+    ],
+    [
+      12,
+      25,
+      34,
+      484,
+      55
+    ],
+    [
+      157,
+      172,
+      148,
+      213,
+      271
+    ]
+  ],
+  "num_train": 9817,
+  "num_validation": 1733,
+  "num_test": 2888,
+  "epochs_configured": 3,
+  "max_length": 256,
+  "batch_size": 8,
+  "gradient_accumulation_steps": 2,
+  "training_minutes": 10.70483115605,
+  "model_files_mb": 94.8218002319336,
+  "model_dir": "/kaggle/working/medical_abstracts_runs/20261125_155748/models/MobileBERT",
+  "first_test_prediction": 2,
+  "selection_metric": "best_validation_macro_f1"
+}

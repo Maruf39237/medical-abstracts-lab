@@ -1,0 +1,12 @@
+{
+  "fingerprint": "876c2637d770084c1ed5b17e257b3c6a65b5bd36e8f2e92b9adba649cca3cd4d",
+  "method": {
+    "name": "Unweighted Cross-Entropy",
+    "loss": "unweighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "microsoft/MiniLM-L12-H384-uncased"
+}

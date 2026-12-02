@@ -1,0 +1,12 @@
+{
+  "fingerprint": "ca45e73cbc147942fc20534947727819f23474b9b7b40c8a63a35654df043212",
+  "method": {
+    "name": "Text Data Augmentation",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "augment"
+  },
+  "model_id": "google/mobilebert-uncased"
+}

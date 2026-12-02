@@ -1,0 +1,12 @@
+{
+  "fingerprint": "c9a3c5aa60c2ed3798c868bc42d99260c2800e7a47c4e9da14fb551a80b80350",
+  "method": {
+    "name": "Increased Epochs",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 5,
+    "lora_epochs": 8,
+    "sampling": "original"
+  },
+  "model_id": "microsoft/MiniLM-L12-H384-uncased"
+}

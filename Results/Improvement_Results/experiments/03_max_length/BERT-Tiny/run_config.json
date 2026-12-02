@@ -1,0 +1,12 @@
+{
+  "fingerprint": "15e734dee9c5f0075763258a7eae7055e2ead3b06f0a668a0574f8e4ba115cb0",
+  "method": {
+    "name": "Maximum Token Length (512)",
+    "loss": "weighted",
+    "max_length": 512,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "prajjwal1/bert-tiny"
+}

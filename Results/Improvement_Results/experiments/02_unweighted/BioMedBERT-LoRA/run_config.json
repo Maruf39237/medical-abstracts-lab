@@ -1,0 +1,12 @@
+{
+  "fingerprint": "3616398f42234c788f43f8f61d3298b840341af722346156ed9ae3ae9f16b591",
+  "method": {
+    "name": "Unweighted Cross-Entropy",
+    "loss": "unweighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext"
+}

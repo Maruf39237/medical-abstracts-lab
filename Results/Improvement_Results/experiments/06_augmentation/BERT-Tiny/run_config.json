@@ -1,0 +1,12 @@
+{
+  "fingerprint": "95457332e807b29d14a2ddeaa9708e154bc9fdc1dd72c083f6d66816374d50e1",
+  "method": {
+    "name": "Text Data Augmentation",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "augment"
+  },
+  "model_id": "prajjwal1/bert-tiny"
+}

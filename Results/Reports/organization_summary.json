@@ -1,0 +1,24 @@
+{
+  "mode": "existing_project",
+  "zip_files": 5,
+  "archives_processed": [
+    "EDA.zip"
+  ],
+  "archive_roles": {
+    "improvement": 2,
+    "eda": 1,
+    "lora": 1,
+    "baseline": 1
+  },
+  "file_status_this_run": {
+    "identical_duplicate_skipped": 35
+  },
+  "expected_model_variants": 42,
+  "variants_passing_file_check": 42,
+  "expected_eda_images": 34,
+  "eda_images_present": 34,
+  "dataset_metadata_present": true,
+  "unclassified_files": 0,
+  "archive_conflicts": 0,
+  "note": "File-presence checks only; no model inference, retraining or metric verification. Different EDA renders preserved under Reports/Recovered_EDA_Originals."
+}

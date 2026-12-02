@@ -1,0 +1,79 @@
+{
+  "status": "success",
+  "fingerprint": "451704fc6ffbb8e67a3ff0dc18d67fd39425dad97f55fc27685ce74f49812a4c",
+  "method_id": "02_unweighted",
+  "method": "Unweighted Cross-Entropy",
+  "model_name": "BERT-Tiny",
+  "model_id": "prajjwal1/bert-tiny",
+  "max_length": 256,
+  "loss": "unweighted",
+  "num_train": 9817,
+  "num_validation": 1733,
+  "num_test": 2888,
+  "epochs_configured": 3,
+  "epochs_completed": 3.0,
+  "validation_accuracy": 0.48817080207732255,
+  "validation_macro_f1": 0.3403995646833365,
+  "total_parameters": 4386565,
+  "trainable_parameters": 4386565,
+  "trainable_percent": 100.0,
+  "batch_size": 8,
+  "gradient_accumulation": 2,
+  "effective_batch_size": 32,
+  "training_minutes_this_session": 1.3883239903833329,
+  "elapsed_minutes_this_session": 1.5609951243833318,
+  "peak_gpu_memory_mb": 130.35888671875,
+  "model_files_mb": 17.6451358795166,
+  "accuracy": 0.4920360110803324,
+  "balanced_accuracy": 0.37707152807685584,
+  "macro_precision": 0.33557683067356536,
+  "weighted_precision": 0.407811111627169,
+  "macro_recall": 0.37707152807685584,
+  "weighted_recall": 0.4920360110803324,
+  "macro_f1": 0.34480299842944406,
+  "weighted_f1": 0.43182680879115015,
+  "micro_f1": 0.4920360110803324,
+  "macro_roc_auc_ovr": 0.752379071131572,
+  "macro_average_precision_ovr": 0.43587011022675204,
+  "log_loss": 1.370316015412816,
+  "matthews_corrcoef": 0.3152420736796911,
+  "cohen_kappa": 0.2873932211548893,
+  "macro_specificity": 0.8540061831577945,
+  "confusion_matrix": [
+    [
+      420,
+      0,
+      0,
+      7,
+      206
+    ],
+    [
+      46,
+      0,
+      0,
+      15,
+      238
+    ],
+    [
+      36,
+      0,
+      0,
+      24,
+      325
+    ],
+    [
+      15,
+      0,
+      0,
+      301,
+      294
+    ],
+    [
+      132,
+      0,
+      1,
+      128,
+      700
+    ]
+  ]
+}

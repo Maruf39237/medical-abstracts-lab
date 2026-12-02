@@ -1,0 +1,12 @@
+{
+  "fingerprint": "881eaa7e12aaf3e2e22cd8c04866e696109c93d94b63cdd0a36e96c2b59279c1",
+  "method": {
+    "name": "Text Data Augmentation",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "augment"
+  },
+  "model_id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext"
+}

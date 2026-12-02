@@ -1,0 +1,79 @@
+{
+  "status": "success",
+  "fingerprint": "09ab1abdca96040937298b059fff098272ac2450e0f500a79de030c68be166fd",
+  "method_id": "03_max_length",
+  "method": "Maximum Token Length (512)",
+  "model_name": "MobileBERT",
+  "model_id": "google/mobilebert-uncased",
+  "max_length": 512,
+  "loss": "weighted",
+  "num_train": 9817,
+  "num_validation": 1733,
+  "num_test": 2888,
+  "epochs_configured": 3,
+  "epochs_completed": 3.0,
+  "validation_accuracy": 0.6203115983843047,
+  "validation_macro_f1": 0.6179660541011549,
+  "total_parameters": 24584453,
+  "trainable_parameters": 24584453,
+  "trainable_percent": 100.0,
+  "batch_size": 4,
+  "gradient_accumulation": 4,
+  "effective_batch_size": 32,
+  "training_minutes_this_session": 21.010081894249986,
+  "elapsed_minutes_this_session": 22.736796565950012,
+  "peak_gpu_memory_mb": 2279.716796875,
+  "model_files_mb": 94.82186126708984,
+  "accuracy": 0.6142659279778393,
+  "balanced_accuracy": 0.6718654605945147,
+  "macro_precision": 0.6012299451929821,
+  "weighted_precision": 0.6212962904983061,
+  "macro_recall": 0.6718654605945147,
+  "weighted_recall": 0.6142659279778393,
+  "macro_f1": 0.6145363839565062,
+  "weighted_f1": 0.591111146961047,
+  "micro_f1": 0.6142659279778393,
+  "macro_roc_auc_ovr": 0.8766051635441274,
+  "macro_average_precision_ovr": 0.6423427342530197,
+  "log_loss": 0.9384703542602238,
+  "matthews_corrcoef": 0.5302591613867733,
+  "cohen_kappa": 0.5171465161789277,
+  "macro_specificity": 0.9036207823683732,
+  "confusion_matrix": [
+    [
+      506,
+      34,
+      42,
+      9,
+      42
+    ],
+    [
+      34,
+      221,
+      5,
+      7,
+      32
+    ],
+    [
+      26,
+      10,
+      284,
+      22,
+      43
+    ],
+    [
+      10,
+      19,
+      45,
+      483,
+      53
+    ],
+    [
+      155,
+      162,
+      158,
+      206,
+      280
+    ]
+  ]
+}

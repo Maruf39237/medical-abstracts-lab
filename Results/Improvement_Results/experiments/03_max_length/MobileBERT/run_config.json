@@ -1,0 +1,12 @@
+{
+  "fingerprint": "09ab1abdca96040937298b059fff098272ac2450e0f500a79de030c68be166fd",
+  "method": {
+    "name": "Maximum Token Length (512)",
+    "loss": "weighted",
+    "max_length": 512,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "google/mobilebert-uncased"
+}

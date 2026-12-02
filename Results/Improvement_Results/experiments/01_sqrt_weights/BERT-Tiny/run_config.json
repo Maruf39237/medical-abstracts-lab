@@ -1,0 +1,12 @@
+{
+  "fingerprint": "e5c52fc7ecc3e717decbbc1e28c6cfb2ace1039a5a9ba4257aae1484befe6f9f",
+  "method": {
+    "name": "Square Root Class Weight",
+    "loss": "sqrt",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "prajjwal1/bert-tiny"
+}

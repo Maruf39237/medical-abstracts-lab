@@ -1,0 +1,12 @@
+{
+  "fingerprint": "a89e7244da1505488f27844bec26e631b16b95d839afc3ee6b5965016739793f",
+  "method": {
+    "name": "Unweighted Cross-Entropy",
+    "loss": "unweighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "google/mobilebert-uncased"
+}

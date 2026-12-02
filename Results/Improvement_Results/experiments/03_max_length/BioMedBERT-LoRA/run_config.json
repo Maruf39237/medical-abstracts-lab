@@ -1,0 +1,12 @@
+{
+  "fingerprint": "1c857846fbd8d1d185cdba6584fde1a9e6a3b066f1a7b9ddd29e5503a9c6990d",
+  "method": {
+    "name": "Maximum Token Length (512)",
+    "loss": "weighted",
+    "max_length": 512,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext"
+}

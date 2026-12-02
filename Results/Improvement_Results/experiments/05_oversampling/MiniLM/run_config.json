@@ -1,0 +1,12 @@
+{
+  "fingerprint": "6c556619460fbd73d3e96494f318a9c1c42d338ae84d294f40e2b4d662c79ca3",
+  "method": {
+    "name": "Random Oversampling",
+    "loss": "unweighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "oversample"
+  },
+  "model_id": "microsoft/MiniLM-L12-H384-uncased"
+}

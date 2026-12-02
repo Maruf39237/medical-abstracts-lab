@@ -1,0 +1,12 @@
+{
+  "fingerprint": "124e6faddda2904417361c389457aa112926b4d7db514041c412b2fadaf65999",
+  "method": {
+    "name": "Text Data Augmentation",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "augment"
+  },
+  "model_id": "huawei-noah/TinyBERT_General_4L_312D"
+}

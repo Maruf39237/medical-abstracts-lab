@@ -1,0 +1,34 @@
+{
+  "dataset_id": "TimSchopf/medical_abstracts",
+  "text_column": "medical_abstract",
+  "target_column": "condition_label",
+  "id2label": {
+    "0": "neoplasms",
+    "1": "digestive system diseases",
+    "2": "nervous system diseases",
+    "3": "cardiovascular diseases",
+    "4": "general pathological conditions"
+  },
+  "label2id": {
+    "neoplasms": 0,
+    "digestive system diseases": 1,
+    "nervous system diseases": 2,
+    "cardiovascular diseases": 3,
+    "general pathological conditions": 4
+  },
+  "original_label_to_model_id": {
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 3,
+    "5": 4
+  },
+  "class_weights_from_training_subset": {
+    "0": 0.9132093023255814,
+    "1": 1.93248031496063,
+    "2": 1.4999236058059588,
+    "3": 0.9462168674698795,
+    "4": 0.6009794918885828
+  },
+  "random_state": 42
+}

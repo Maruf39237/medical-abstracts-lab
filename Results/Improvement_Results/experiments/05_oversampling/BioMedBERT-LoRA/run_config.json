@@ -1,0 +1,12 @@
+{
+  "fingerprint": "94788a20944298c2f611204271429beca449c0c943675f569777b4a92f3ea0b2",
+  "method": {
+    "name": "Random Oversampling",
+    "loss": "unweighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "oversample"
+  },
+  "model_id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext"
+}

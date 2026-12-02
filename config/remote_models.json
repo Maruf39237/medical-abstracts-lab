@@ -1,0 +1,214 @@
+{
+  "models": {
+    "BERT-Tiny::baseline": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Classification/BERT-Tiny"
+    },
+    "TinyBERT::baseline": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Classification/TinyBERT"
+    },
+    "DistilBERT::baseline": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Classification/DistilBERT"
+    },
+    "MiniLM::baseline": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Classification/MiniLM"
+    },
+    "MobileBERT::baseline": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Classification/MobileBERT"
+    },
+    "BioMedBERT-LoRA::baseline": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_LoRA/fp16_streamlit_model"
+    },
+    "BERT-Tiny::01_sqrt_weights": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/01_sqrt_weights/BERT-Tiny"
+    },
+    "TinyBERT::01_sqrt_weights": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/01_sqrt_weights/TinyBERT"
+    },
+    "DistilBERT::01_sqrt_weights": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/01_sqrt_weights/DistilBERT"
+    },
+    "MiniLM::01_sqrt_weights": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/01_sqrt_weights/MiniLM"
+    },
+    "MobileBERT::01_sqrt_weights": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/01_sqrt_weights/MobileBERT"
+    },
+    "BioMedBERT-LoRA::01_sqrt_weights": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/01_sqrt_weights/BioMedBERT-LoRA"
+    },
+    "BERT-Tiny::02_unweighted": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/02_unweighted/BERT-Tiny"
+    },
+    "TinyBERT::02_unweighted": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/02_unweighted/TinyBERT"
+    },
+    "DistilBERT::02_unweighted": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/02_unweighted/DistilBERT"
+    },
+    "MiniLM::02_unweighted": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/02_unweighted/MiniLM"
+    },
+    "MobileBERT::02_unweighted": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/02_unweighted/MobileBERT"
+    },
+    "BioMedBERT-LoRA::02_unweighted": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/02_unweighted/BioMedBERT-LoRA"
+    },
+    "BERT-Tiny::03_max_length": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/03_max_length/BERT-Tiny"
+    },
+    "TinyBERT::03_max_length": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/03_max_length/TinyBERT"
+    },
+    "DistilBERT::03_max_length": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/03_max_length/DistilBERT"
+    },
+    "MiniLM::03_max_length": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/03_max_length/MiniLM"
+    },
+    "MobileBERT::03_max_length": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/03_max_length/MobileBERT"
+    },
+    "BioMedBERT-LoRA::03_max_length": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/03_max_length/BioMedBERT-LoRA"
+    },
+    "BERT-Tiny::04_more_epochs": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/04_more_epochs/BERT-Tiny"
+    },
+    "TinyBERT::04_more_epochs": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/04_more_epochs/TinyBERT"
+    },
+    "DistilBERT::04_more_epochs": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/04_more_epochs/DistilBERT"
+    },
+    "MiniLM::04_more_epochs": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/04_more_epochs/MiniLM"
+    },
+    "MobileBERT::04_more_epochs": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/04_more_epochs/MobileBERT"
+    },
+    "BioMedBERT-LoRA::04_more_epochs": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/04_more_epochs/BioMedBERT-LoRA"
+    },
+    "BERT-Tiny::05_oversampling": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/05_oversampling/BERT-Tiny"
+    },
+    "TinyBERT::05_oversampling": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/05_oversampling/TinyBERT"
+    },
+    "DistilBERT::05_oversampling": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/05_oversampling/DistilBERT"
+    },
+    "MiniLM::05_oversampling": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/05_oversampling/MiniLM"
+    },
+    "MobileBERT::05_oversampling": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/05_oversampling/MobileBERT"
+    },
+    "BioMedBERT-LoRA::05_oversampling": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/05_oversampling/BioMedBERT-LoRA"
+    },
+    "BERT-Tiny::06_augmentation": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/06_augmentation/BERT-Tiny"
+    },
+    "TinyBERT::06_augmentation": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/06_augmentation/TinyBERT"
+    },
+    "DistilBERT::06_augmentation": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/06_augmentation/DistilBERT"
+    },
+    "MiniLM::06_augmentation": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/06_augmentation/MiniLM"
+    },
+    "MobileBERT::06_augmentation": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/06_augmentation/MobileBERT"
+    },
+    "BioMedBERT-LoRA::06_augmentation": {
+      "repo_id": "Maruf39237/medical-abstracts-lab-models",
+      "revision": "c1c930dd5cadc656c90140f40124b166f4eaac3f",
+      "subfolder": "Models/Medical_Abstracts_Improvement/06_augmentation/BioMedBERT-LoRA"
+    }
+  }
+}

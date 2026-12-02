@@ -1,0 +1,94 @@
+{
+  "accuracy": 0.6381578947368421,
+  "balanced_accuracy": 0.7118217654148044,
+  "macro_precision": 0.6373186757975176,
+  "weighted_precision": 0.6728718986366092,
+  "macro_recall": 0.7118217654148044,
+  "weighted_recall": 0.6381578947368421,
+  "macro_f1": 0.6352138971499958,
+  "weighted_f1": 0.6055790804774205,
+  "macro_roc_auc_ovr": 0.8865994586535461,
+  "macro_average_precision_ovr": 0.6699755740391504,
+  "confusion_matrix": [
+    [
+      532,
+      39,
+      35,
+      7,
+      20
+    ],
+    [
+      30,
+      253,
+      3,
+      1,
+      12
+    ],
+    [
+      25,
+      11,
+      301,
+      23,
+      25
+    ],
+    [
+      15,
+      24,
+      40,
+      506,
+      25
+    ],
+    [
+      162,
+      176,
+      164,
+      208,
+      251
+    ]
+  ],
+  "classification_report": {
+    "neoplasms": {
+      "precision": 0.6963350785340314,
+      "recall": 0.8404423380726699,
+      "f1-score": 0.7616320687186829,
+      "support": 633.0
+    },
+    "digestive system diseases": {
+      "precision": 0.5029821073558648,
+      "recall": 0.8461538461538461,
+      "f1-score": 0.6309226932668329,
+      "support": 299.0
+    },
+    "nervous system diseases": {
+      "precision": 0.5543278084714549,
+      "recall": 0.7818181818181819,
+      "f1-score": 0.6487068965517241,
+      "support": 385.0
+    },
+    "cardiovascular diseases": {
+      "precision": 0.6791946308724832,
+      "recall": 0.8295081967213115,
+      "f1-score": 0.7468634686346863,
+      "support": 610.0
+    },
+    "general pathological conditions": {
+      "precision": 0.7537537537537538,
+      "recall": 0.2611862643080125,
+      "f1-score": 0.38794435857805254,
+      "support": 961.0
+    },
+    "accuracy": 0.6381578947368421,
+    "macro avg": {
+      "precision": 0.6373186757975176,
+      "recall": 0.7118217654148044,
+      "f1-score": 0.6352138971499958,
+      "support": 2888.0
+    },
+    "weighted avg": {
+      "precision": 0.6728718986366092,
+      "recall": 0.6381578947368421,
+      "f1-score": 0.6055790804774205,
+      "support": 2888.0
+    }
+  }
+}

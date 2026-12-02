@@ -1,0 +1,12 @@
+{
+  "fingerprint": "1158ae23d568b7585e530ef3095857eb01f2249056ed032d79c7f17c4a094073",
+  "method": {
+    "name": "Increased Epochs",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 5,
+    "lora_epochs": 8,
+    "sampling": "original"
+  },
+  "model_id": "huawei-noah/TinyBERT_General_4L_312D"
+}

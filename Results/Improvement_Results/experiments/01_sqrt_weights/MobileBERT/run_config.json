@@ -1,0 +1,12 @@
+{
+  "fingerprint": "525a453435cc2c4db1f682b676e24ed5189f43b377cc3ed98118e8fcd069d11a",
+  "method": {
+    "name": "Square Root Class Weight",
+    "loss": "sqrt",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "google/mobilebert-uncased"
+}

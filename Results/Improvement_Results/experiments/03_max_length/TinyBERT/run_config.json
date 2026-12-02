@@ -1,0 +1,12 @@
+{
+  "fingerprint": "02f5a2ef9268ed93eb0124efe2e9f8ccda2f280fddf4b7c9a0e165c62e854fa4",
+  "method": {
+    "name": "Maximum Token Length (512)",
+    "loss": "weighted",
+    "max_length": 512,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "original"
+  },
+  "model_id": "huawei-noah/TinyBERT_General_4L_312D"
+}

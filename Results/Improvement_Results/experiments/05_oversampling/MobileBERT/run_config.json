@@ -1,0 +1,12 @@
+{
+  "fingerprint": "3251a1d1df16ba966db1a291161fcc7dc201ca84cebb668964ca39ed8977249b",
+  "method": {
+    "name": "Random Oversampling",
+    "loss": "unweighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "oversample"
+  },
+  "model_id": "google/mobilebert-uncased"
+}

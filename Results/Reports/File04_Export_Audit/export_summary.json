@@ -1,0 +1,19 @@
+{
+  "source": "/kaggle/input/notebooks/mohiuddinmaruf/04-medical-abstracts-performance-improvement/medical_abstracts_improvement_v1",
+  "expected_experiments": 36,
+  "successful_metrics": 36,
+  "experiments_passing_file_audit": 36,
+  "successful_runs_with_model_files": 36,
+  "missing_shared_files": [],
+  "selected_streamlit_model_files_present": true,
+  "selected_streamlit_model_issues": "",
+  "checkpoint_file_count": 0,
+  "checkpoint_bytes": 0,
+  "checkpoint_export_requested": false,
+  "notes": [
+    "File-presence audit, not an inference or weight-integrity test.",
+    "LoRA adapters require their original base model.",
+    "Console-only outputs cannot be recovered from saved files.",
+    "No training or dataset loading is performed."
+  ]
+}

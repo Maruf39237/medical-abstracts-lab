@@ -1,0 +1,18 @@
+{
+  "source": "kaggle/03-biomedbert-lora-medical-abstracts.ipynb: saved console output and configuration; Results/LoRA_Results/tables/training_history.json: train_runtime and epoch",
+  "num_train": 9817,
+  "num_validation": 1733,
+  "num_test": 2888,
+  "max_length": 256,
+  "epochs_configured": 6,
+  "epochs_completed": 4,
+  "batch_size": 8,
+  "gradient_accumulation": 2,
+  "effective_batch_size": 16,
+  "total_parameters": 111259402,
+  "trainable_parameters": 1773317,
+  "trainable_percent": 1.5938581082792447,
+  "training_minutes": 18.32,
+  "model_files_mb": 209.74,
+  "model_files_source": "Notebook 03, cell index 19: printed FP16 model and tokenizer size, rounded to two decimals (bytes / 1024**2). Not original adapter size."
+}

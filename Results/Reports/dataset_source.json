@@ -1,0 +1,1 @@
+{"repos": [{"repoId": "TimSchopf/medical_abstracts", "repoType": "dataset", "commitHash": "d6afbd7ff4eb215db2470980023d7d7a3dfee7dc", "filePaths": ["README.md", "labels/train-00000-of-00001.parquet", "data/test-00000-of-00001.parquet", "data/train-00000-of-00001.parquet"]}]}

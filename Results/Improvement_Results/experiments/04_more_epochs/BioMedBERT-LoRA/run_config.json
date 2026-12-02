@@ -1,0 +1,12 @@
+{
+  "fingerprint": "71768b09d18755ebccb230993d8d9e9db375eef073afa9e3da429715cf406e7f",
+  "method": {
+    "name": "Increased Epochs",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 5,
+    "lora_epochs": 8,
+    "sampling": "original"
+  },
+  "model_id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext"
+}

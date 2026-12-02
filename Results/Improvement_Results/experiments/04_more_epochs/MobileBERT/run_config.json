@@ -1,0 +1,12 @@
+{
+  "fingerprint": "d2a351cbf233392f68d2756ab7e5ccf48370c6887957f5e54bdad47a3f3da00e",
+  "method": {
+    "name": "Increased Epochs",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 5,
+    "lora_epochs": 8,
+    "sampling": "original"
+  },
+  "model_id": "google/mobilebert-uncased"
+}

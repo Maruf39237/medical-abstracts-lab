@@ -1,0 +1,10 @@
+﻿old_relative_path,new_relative_path
+Assets/Medical_Abstracts_Classification,Baseline_Results
+Assets/Medical_Abstracts_EDA,EDA
+Assets/Medical_Abstracts_Improvement,Improvement_Results
+Assets/Medical_Abstracts_LoRA,LoRA_Results
+Deployment,Deployment
+Models,Models
+Pages,Pages
+Reports,Reports
+Unclassified,Unclassified

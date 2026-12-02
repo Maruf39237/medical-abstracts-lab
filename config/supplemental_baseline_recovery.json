@@ -1,0 +1,207 @@
+{
+  "BERT-Tiny": {
+    "source": "kaggle/02-pretrained-models-run.ipynb; cell index 18, output index 1 (zero-based); displayed epoch table, rounded to six decimal places",
+    "model_id": "prajjwal1/bert-tiny",
+    "baseline_validation_macro_f1": 0.4134070459949757,
+    "validation_accuracy": 0.436238,
+    "best_epoch": 3,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.5649,
+        "eval_loss": 1.550161,
+        "eval_accuracy": 0.388344,
+        "eval_macro_f1": 0.36485,
+        "eval_weighted_f1": 0.372117,
+        "eval_macro_precision": 0.368428,
+        "eval_macro_recall": 0.392478
+      },
+      {
+        "epoch": 2,
+        "loss": 1.4851,
+        "eval_loss": 1.46069,
+        "eval_accuracy": 0.432776,
+        "eval_macro_f1": 0.409365,
+        "eval_weighted_f1": 0.378508,
+        "eval_macro_precision": 0.415925,
+        "eval_macro_recall": 0.484333
+      },
+      {
+        "epoch": 3,
+        "loss": 1.4368,
+        "eval_loss": 1.426113,
+        "eval_accuracy": 0.436238,
+        "eval_macro_f1": 0.413407,
+        "eval_weighted_f1": 0.381345,
+        "eval_macro_precision": 0.433866,
+        "eval_macro_recall": 0.491428
+      }
+    ],
+    "parameter_reference": 4386565,
+    "parameter_reference_source": "Six Notebook 04 improvement metrics for the same model ID; reference only until local baseline config is verified."
+  },
+  "TinyBERT": {
+    "source": "kaggle/02-pretrained-models-run.ipynb; cell index 18, output index 4 (zero-based); displayed epoch table, rounded to six decimal places",
+    "model_id": "huawei-noah/TinyBERT_General_4L_312D",
+    "baseline_validation_macro_f1": 0.4476151066114652,
+    "validation_accuracy": 0.491056,
+    "best_epoch": 3,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.5662,
+        "eval_loss": 1.514935,
+        "eval_accuracy": 0.384305,
+        "eval_macro_f1": 0.308835,
+        "eval_weighted_f1": 0.30044,
+        "eval_macro_precision": 0.362924,
+        "eval_macro_recall": 0.405084
+      },
+      {
+        "epoch": 2,
+        "loss": 1.3137,
+        "eval_loss": 1.287135,
+        "eval_accuracy": 0.469706,
+        "eval_macro_f1": 0.412205,
+        "eval_weighted_f1": 0.373737,
+        "eval_macro_precision": 0.358141,
+        "eval_macro_recall": 0.517164
+      },
+      {
+        "epoch": 3,
+        "loss": 1.2415,
+        "eval_loss": 1.221714,
+        "eval_accuracy": 0.491056,
+        "eval_macro_f1": 0.447615,
+        "eval_weighted_f1": 0.402431,
+        "eval_macro_precision": 0.51467,
+        "eval_macro_recall": 0.556457
+      }
+    ],
+    "parameter_reference": 14351813,
+    "parameter_reference_source": "Six Notebook 04 improvement metrics for the same model ID; reference only until local baseline config is verified."
+  },
+  "DistilBERT": {
+    "source": "kaggle/02-pretrained-models-run.ipynb; cell index 18, output index 7 (zero-based); displayed epoch table, rounded to six decimal places",
+    "model_id": "distilbert-base-uncased",
+    "baseline_validation_macro_f1": 0.6158075954073164,
+    "validation_accuracy": 0.619735,
+    "best_epoch": 3,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.9256,
+        "eval_loss": 0.903192,
+        "eval_accuracy": 0.601847,
+        "eval_macro_f1": 0.591033,
+        "eval_weighted_f1": 0.55971,
+        "eval_macro_precision": 0.596774,
+        "eval_macro_recall": 0.672117
+      },
+      {
+        "epoch": 2,
+        "loss": 0.7942,
+        "eval_loss": 0.867188,
+        "eval_accuracy": 0.609925,
+        "eval_macro_f1": 0.602199,
+        "eval_weighted_f1": 0.574776,
+        "eval_macro_precision": 0.598895,
+        "eval_macro_recall": 0.675182
+      },
+      {
+        "epoch": 3,
+        "loss": 0.7559,
+        "eval_loss": 0.852809,
+        "eval_accuracy": 0.619735,
+        "eval_macro_f1": 0.615808,
+        "eval_weighted_f1": 0.591152,
+        "eval_macro_precision": 0.609278,
+        "eval_macro_recall": 0.685667
+      }
+    ],
+    "parameter_reference": 66957317,
+    "parameter_reference_source": "Six Notebook 04 improvement metrics for the same model ID; reference only until local baseline config is verified."
+  },
+  "MiniLM": {
+    "source": "kaggle/02-pretrained-models-run.ipynb; cell index 18, output index 10 (zero-based); displayed epoch table, rounded to six decimal places",
+    "model_id": "microsoft/MiniLM-L12-H384-uncased",
+    "baseline_validation_macro_f1": 0.544643201386593,
+    "validation_accuracy": 0.561454,
+    "best_epoch": 3,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.2117,
+        "eval_loss": 1.136744,
+        "eval_accuracy": 0.533179,
+        "eval_macro_f1": 0.489296,
+        "eval_weighted_f1": 0.435467,
+        "eval_macro_precision": 0.527352,
+        "eval_macro_recall": 0.606277
+      },
+      {
+        "epoch": 2,
+        "loss": 0.9685,
+        "eval_loss": 0.971966,
+        "eval_accuracy": 0.553953,
+        "eval_macro_f1": 0.531864,
+        "eval_weighted_f1": 0.479972,
+        "eval_macro_precision": 0.551871,
+        "eval_macro_recall": 0.652184
+      },
+      {
+        "epoch": 3,
+        "loss": 0.9512,
+        "eval_loss": 0.938904,
+        "eval_accuracy": 0.561454,
+        "eval_macro_f1": 0.544643,
+        "eval_weighted_f1": 0.497916,
+        "eval_macro_precision": 0.553174,
+        "eval_macro_recall": 0.653292
+      }
+    ],
+    "parameter_reference": 33361925,
+    "parameter_reference_source": "Six Notebook 04 improvement metrics for the same model ID; reference only until local baseline config is verified."
+  },
+  "MobileBERT": {
+    "source": "kaggle/02-pretrained-models-run.ipynb; cell index 18, output index 13 (zero-based); displayed epoch table, rounded to six decimal places",
+    "model_id": "google/mobilebert-uncased",
+    "baseline_validation_macro_f1": 0.6156223934987188,
+    "validation_accuracy": 0.617426,
+    "best_epoch": 2,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.0058,
+        "eval_loss": 0.939005,
+        "eval_accuracy": 0.585113,
+        "eval_macro_f1": 0.576157,
+        "eval_weighted_f1": 0.547519,
+        "eval_macro_precision": 0.574522,
+        "eval_macro_recall": 0.649067
+      },
+      {
+        "epoch": 2,
+        "loss": 0.858,
+        "eval_loss": 0.881066,
+        "eval_accuracy": 0.617426,
+        "eval_macro_f1": 0.615622,
+        "eval_weighted_f1": 0.595732,
+        "eval_macro_precision": 0.602624,
+        "eval_macro_recall": 0.673831
+      },
+      {
+        "epoch": 3,
+        "loss": 0.8316,
+        "eval_loss": 0.871299,
+        "eval_accuracy": 0.616272,
+        "eval_macro_f1": 0.613575,
+        "eval_weighted_f1": 0.594265,
+        "eval_macro_precision": 0.601675,
+        "eval_macro_recall": 0.672912
+      }
+    ],
+    "parameter_reference": 24584453,
+    "parameter_reference_source": "Six Notebook 04 improvement metrics for the same model ID; reference only until local baseline config is verified."
+  }
+}

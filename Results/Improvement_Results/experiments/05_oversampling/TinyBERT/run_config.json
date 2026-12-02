@@ -1,0 +1,12 @@
+{
+  "fingerprint": "3ceacedc127c98566374d9e929df7c1271bfa0d2e0653de6a8bfd20a98f21fdc",
+  "method": {
+    "name": "Random Oversampling",
+    "loss": "unweighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "oversample"
+  },
+  "model_id": "huawei-noah/TinyBERT_General_4L_312D"
+}

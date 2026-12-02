@@ -1,0 +1,12 @@
+{
+  "fingerprint": "f55d0dae7d00240d5d39f300fe203d84f4a8b0bbabd25da9827999263d6f41b8",
+  "method": {
+    "name": "Random Oversampling",
+    "loss": "unweighted",
+    "max_length": 256,
+    "epochs": 3,
+    "lora_epochs": 6,
+    "sampling": "oversample"
+  },
+  "model_id": "distilbert-base-uncased"
+}

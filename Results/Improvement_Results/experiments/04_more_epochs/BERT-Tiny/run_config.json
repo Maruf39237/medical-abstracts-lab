@@ -1,0 +1,12 @@
+{
+  "fingerprint": "e5b0cba64e8b14c2e923e55dfe71e6ea5ea96e1f7a6bbe63308e52b54ca68e87",
+  "method": {
+    "name": "Increased Epochs",
+    "loss": "weighted",
+    "max_length": 256,
+    "epochs": 5,
+    "lora_epochs": 8,
+    "sampling": "original"
+  },
+  "model_id": "prajjwal1/bert-tiny"
+}

@@ -1,0 +1,79 @@
+{
+  "status": "success",
+  "fingerprint": "b182f0576a6b3c5c7837abc45e9c8e70377f07928c6a69c9c5ea32ae104f9964",
+  "method_id": "06_augmentation",
+  "method": "Text Data Augmentation",
+  "model_name": "MiniLM",
+  "model_id": "microsoft/MiniLM-L12-H384-uncased",
+  "max_length": 256,
+  "loss": "weighted",
+  "num_train": 13125,
+  "num_validation": 1733,
+  "num_test": 2888,
+  "epochs_configured": 3,
+  "epochs_completed": 2.9939098660170522,
+  "validation_accuracy": 0.5781881130986728,
+  "validation_macro_f1": 0.5656939529042468,
+  "total_parameters": 33361925,
+  "trainable_parameters": 33361925,
+  "trainable_percent": 100.0,
+  "batch_size": 8,
+  "gradient_accumulation": 2,
+  "effective_batch_size": 32,
+  "training_minutes_this_session": 7.4239546887833665,
+  "elapsed_minutes_this_session": 7.780496292533341,
+  "peak_gpu_memory_mb": 1172.28271484375,
+  "model_files_mb": 128.1952085494995,
+  "accuracy": 0.5948753462603878,
+  "balanced_accuracy": 0.673621299875812,
+  "macro_precision": 0.5866271056721466,
+  "weighted_precision": 0.6121479987411965,
+  "macro_recall": 0.673621299875812,
+  "weighted_recall": 0.5948753462603878,
+  "macro_f1": 0.5853160920135798,
+  "weighted_f1": 0.5457471282448959,
+  "micro_f1": 0.5948753462603878,
+  "macro_roc_auc_ovr": 0.8692296900781601,
+  "macro_average_precision_ovr": 0.6306980768800005,
+  "log_loss": 1.0411123078270008,
+  "matthews_corrcoef": 0.5249370515585073,
+  "cohen_kappa": 0.5001111781286657,
+  "macro_specificity": 0.9006577804944398,
+  "confusion_matrix": [
+    [
+      526,
+      42,
+      33,
+      12,
+      20
+    ],
+    [
+      40,
+      233,
+      7,
+      3,
+      16
+    ],
+    [
+      29,
+      13,
+      292,
+      24,
+      27
+    ],
+    [
+      17,
+      23,
+      32,
+      510,
+      28
+    ],
+    [
+      175,
+      217,
+      176,
+      236,
+      157
+    ]
+  ]
+}

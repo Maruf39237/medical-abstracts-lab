@@ -1,0 +1,9 @@
+Item,Value
+Dataset ID,TimSchopf/medical_abstracts
+Total abstracts,"14,438"
+Training abstracts,"11,550"
+Test abstracts,"2,888"
+Number of classes,5
+Text column,medical_abstract
+Target column,condition_label
+Combined dataframe columns,4
